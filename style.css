@@ -1,0 +1,124 @@
+/* 基本設定 */
+body {
+    font-family: 'Noto Sans TC', sans-serif;
+    line-height: 1.8;
+    background-color: #fdfaf6;
+    color: #4a4a4a;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 標頭 */
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0ddd7;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #333;
+    font-weight: 500;
+}
+
+header p {
+    color: #777;
+    font-size: 1.1em;
+}
+
+/* 主內容區 */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.city-section, .top-ten-section {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.city-section h2, .top-ten-section h2 {
+    color: #8c7851;
+    border-bottom: 1px solid #f0ebe4;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* 每日行程 */
+.day-title {
+    cursor: pointer;
+    padding: 10px;
+    background-color: #f9f7f3;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+    user-select: none; /* 防止文字被選取 */
+}
+
+.day-title:hover {
+    background-color: #f0ebe4;
+}
+
+/* 展開/收合內容 */
+.day-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out, padding 0.5s ease;
+    padding: 0 15px;
+}
+
+.day-content.show {
+    max-height: 1000px; /* 一個足夠大的值 */
+    padding: 15px 15px;
+}
+
+
+/* 行程地點 */
+.location {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dotted #e0ddd7;
+}
+
+.location:last-child {
+    border-bottom: none;
+}
+
+.location span {
+    margin-left: 10px;
+    color: #666;
+    font-size: 0.95em;
+}
+
+.location a {
+    text-decoration: none;
+    color: #5b7db1;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.location a:hover {
+    color: #c88d64;
+}
+
+
+/* Top 10 列表 */
+.top-ten-section ul {
+    list-style: none;
+    padding-left: 0;
+}
+.top-ten-section li {
+    padding: 5px 0;
+}
+
+/* 頁腳 */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #999;
+    font-size: 0.9em;
+}
